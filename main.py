@@ -1,11 +1,39 @@
-'''
-Main.py - Super swietny program, ktory mnozy wektory.
-'''
+ 
 
-import numpy as np
+import numpy as np 
 
-if __name__ == '__main__':
-    a = np.ones(5)*2
-    b = np.ones(5)*5
+   
 
-    print(a * b)
+def add(a, b): 
+
+      return a + b 
+
+   
+
+def subtract(a, b): 
+
+      return a - b 
+
+   
+
+def multiply(a, b): 
+
+      return a * b 
+
+   
+
+def divide(a, b): 
+
+      return a / b 
+
+   
+
+if __name__ == "__main__": 
+
+      print(add(1, 2)) 
+
+      print(subtract(1, 2)) 
+
+      print(multiply(1, 2)) 
+
+      print(divide(1, 2)) 
