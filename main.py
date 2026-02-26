@@ -1,39 +1,33 @@
- 
+''' 
+
+  To jest bylejaki program w Pythonie do ilustracji działania Gita. 
+
+   
+
+  Autor: Brajan Kowalik
+
+  ''' 
+
+   
 
 import numpy as np 
 
    
 
-def add(a, b): 
-
-      return a + b 
+if __name__ == '__main__': 
 
    
 
-def subtract(a, b): 
+      print("Oto bylejaki program w Pythonie") 
 
-      return a - b 
-
-   
-
-def multiply(a, b): 
-
-      return a * b 
+      print("który robi niewiadomo co") 
 
    
 
-def divide(a, b): 
+      a = np.array([1, 2, 3, 4, 5]) 
 
-      return a / b 
+      b = np.array([5, 6, 7, 8, 9]) 
 
    
 
-if __name__ == "__main__": 
-
-      print(add(1, 2)) 
-
-      print(subtract(1, 2)) 
-
-      print(multiply(1, 2)) 
-
-      print(divide(1, 2)) 
+      print(a + b) 
