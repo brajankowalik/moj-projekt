@@ -1,6 +1,6 @@
 ''' 
 
-  To jest bylejaki program w Pythonie do ilustracji działania Gita. 
+  lalalalallal robie zadanie 1 i to moj opis. 
 
    
 
@@ -18,7 +18,7 @@ if __name__ == '__main__':
 
    
 
-      print("Oto bylejaki program w Pythonie") 
+      print("nowy super opis lab1") 
 
       print("który robi niewiadomo co") 
 
